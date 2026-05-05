@@ -1,0 +1,21 @@
+{
+  "name": "meu-primeiro-servidor",
+  "version": "1.0.0",
+  "description": "Meu primeiro servidor usando Node.js, Express e Sequelize",
+  "main": "app.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+
+  "dependencies": {
+    "body-parser": "^2.2.2",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "mysql2": "^3.22.3",
+    "sequelize": "^6.37.8"
+  }
+}
